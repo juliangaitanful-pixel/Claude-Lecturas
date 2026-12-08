@@ -31,6 +31,15 @@ Texto completo convertido con markitdown, para estudio personal. Los que vienen 
 | 31 | [Lippincott · 12 tendencias para 2026](31-Lippincott-12-Trends-2026.md) | [Web](https://lippincott.com/ideas/12-trends-set-to-define-2026) |
 | 32 | [Frontify · Rebranding Redefined (2026)](32-Frontify-Rebranding-Redefined-2026.md) | [PDF](https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf) |
 | 33 | [Adobe · Creative Trends 2026](33-Adobe-Creative-Trends-2026.md) | [Web](https://business.adobe.com/blog/adobe-2026-creative-trends-forecast) |
+| 34 | [Ipsos · Recognisably You (2026)](34-Ipsos-Recognisably-You-2026.md) | [PDF](https://www.ipsos.com/sites/default/files/ct/publication/documents/2026-09/ipsos-voices-recognisably-you.pdf) |
+| 35 | [Figma · The business value of design systems (2025)](35-Figma-Business-Value-of-Design-Systems-2025.md) | [PDF](https://static.figma.com/uploads/3f6bc1ba529a9d0916f77fbc759e0ff424a01927) |
+| 36 | [zeroheight · Design Systems Report 2025](36-zeroheight-Design-Systems-Report-2025.md) | [PDF](https://othr.zeroheight.com/hubfs/zeroheight%20-%20Design%20System%20Report%202025%20-%20release%20version.pdf) |
+| 37 | [Adobe · Brand Intelligence, investigación global](37-Adobe-Brand-Intelligence-Global-Research.md) | [PDF](https://business.adobe.com/assets/pdfs/resources/sdk/brand-intelligence-global-research/brand-intelligence-global-research.pdf) |
+| 38 | [Lucidpress · State of Brand Consistency (2019)](38-Lucidpress-State-of-Brand-Consistency-2019.md) | [PDF](https://pubsecure.lucidpress.com/6e525791-56c1-4b3b-b9c4-e3db88727507/document.pdf) |
+| 39 | [IPA · The Long and the Short of It (Binet y Field)](39-IPA-Long-and-Short-of-It.md) | [PDF](https://ipa.co.uk/media/14463/long_and_short_of_it_presentation_final_030424.pdf) |
+| 40 | [Kantar · 10 Charts to Make You a More Effective Marketer (2026)](40-Kantar-10-Charts-Effectiveness-2026.md) | [PDF](https://assets-eur.mkt.dynamics.com/58bdcc53-8481-ef11-ac1e-000d3a3a016a/digitalassets/docs/917363ff-4f00-f111-8406-6045bd94cca0) |
+| 41 | [Kantar · Advertising Effectiveness Awards 2026](41-Kantar-Advertising-Effectiveness-Awards-2026.md) | [PDF](https://assets-eur.mkt.dynamics.com/58bdcc53-8481-ef11-ac1e-000d3a3a016a/digitalassets/docs/e164244d-e83c-f111-88b6-6045bd94d61c) |
+| 42 | [McKinsey · Experience-led growth](42-McKinsey-Experience-Led-Growth.md) | [PDF](https://www.mckinsey.com/~/media/mckinsey/business%20functions/marketing%20and%20sales/our%20insights/experience%20led%20growth%20a%20new%20way%20to%20create%20value/experience-led-growth-a-new-way-to-create-value.pdf) |
 
 ## Pendientes (sin texto completo)
 
