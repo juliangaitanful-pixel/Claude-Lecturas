@@ -12,6 +12,7 @@ Texto completo convertido con markitdown, para estudio personal. Los que vienen 
 | 06 | [McKinsey · The Future of Brand Strategy (2020)](06-McKinsey-Future-of-Brand-Strategy-Go-Electric.md) | [Web](https://www.mckinsey.com/business-functions/marketing-and-sales/our-insights/the-future-of-brand-strategy-its-time-to-go-electric) |
 | 07 | [Accenture · Fjord Trends 2020](07-Accenture-Fjord-Trends-2020.md) | [PDF](https://bankingblog.accenture.com/wp-content/uploads/2020/03/Accenture-Fjord-Trends-2020-Report_01.pdf) |
 | 08 | [Siegel+Gale · World's Simplest Brands B2B 2026](08-SiegelGale-Worlds-Simplest-Brands-B2B-2026.md) | [Web](https://www.siegelgale.com/focus/worlds-simplest-brands-2026-b2b/) |
+| 09 | [D&AD · Trend Report 2025](09-DandAD-Trend-Report-2025.md) | [PDF](https://media.dandad.org/documents/d-ad-2025-trend-report-250929.pdf) |
 | 10 | [LogoLounge · 2026 Logo Trend Report](10-LogoLounge-2026-Logo-Trend-Report.md) | [Web](https://www.logolounge.com/trend/2026-logo-trend-report) |
 | 11 | [PwC · Whom do consumers really trust? (2018)](11-PwC-Whom-Do-Consumers-Trust-2018.md) | [PDF](https://www.pwc.com/co/es/industrias/Retail/insights/trust_vf.pdf) |
 | 12 | [Deloitte · Global Marketing Trends 2020](12-Deloitte-Global-Marketing-Trends-2020.md) | [PDF](https://www.deloitte.com/content/dam/assets-shared/legacy/docs/insights/2022/gx-2020-global-marketing-trends.pdf) |
@@ -28,14 +29,13 @@ Texto completo convertido con markitdown, para estudio personal. Los que vienen 
 | 27 | [Kantar · The State of Marketing 2026](27-Kantar-State-of-Marketing-2026.md) | [Web](https://www.kantar.com/nl/campaigns/the-state-of-marketing) |
 | 28 | [Lippincott · Go-to Brands 2025](28-Lippincott-Go-to-Brands-2025.md) | [Web](https://www.lippincott.com/go-to-brands-2025/) |
 | 31 | [Lippincott · 12 tendencias para 2026](31-Lippincott-12-Trends-2026.md) | [Web](https://lippincott.com/ideas/12-trends-set-to-define-2026) |
+| 32 | [Frontify · Rebranding Redefined (2026)](32-Frontify-Rebranding-Redefined-2026.md) | [PDF](https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf) |
 | 33 | [Adobe · Creative Trends 2026](33-Adobe-Creative-Trends-2026.md) | [Web](https://business.adobe.com/blog/adobe-2026-creative-trends-forecast) |
 
 ## Pendientes (sin texto completo)
 
 | Informe | Motivo | Original |
 |---|---|---|
-| D&AD · Trend Report 2025 | La descarga no se guardó | [PDF](https://media.dandad.org/documents/d-ad-2025-trend-report-250929.pdf) |
-| Frontify · Rebranding Redefined 2026 | La descarga no se guardó | [PDF](https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf) |
 | EY · Global Alumni Survey 2018 | La página ya no existe | — |
 | KPMG · Customer Experience Excellence 2025–2026 | Enlace roto (404) | [Web](https://kpmg.com/uk/en/services/consulting/customer/customer-experience-excellence.html) |
 | Interbrand · Best Global Brands 2025 | Solo copia bloqueada | [Web](https://tools.prnewswire.com/en-us/live/20813/release/20251015EN97278) |
