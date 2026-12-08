@@ -37,7 +37,7 @@ Texto completo convertido con markitdown, para estudio personal. Los que vienen 
 | D&AD · Trend Report 2025 | La descarga no se guardó | [PDF](https://media.dandad.org/documents/d-ad-2025-trend-report-250929.pdf) |
 | Frontify · Rebranding Redefined 2026 | La descarga no se guardó | [PDF](https://info.frontify.com/hubfs/Guides/Frontify-rebranding_redefined-en.pdf) |
 | EY · Global Alumni Survey 2018 | La página ya no existe | — |
-| KPMG · Customer Experience Excellence 2025–2026 | Enlace roto (404) | [Web](https://kpmg.com/xx/en/what-we-do/services/advisory/customer/customer-experience-excellence.html) |
-| Interbrand · Best Global Brands 2025 | Solo copia bloqueada | [Web](https://interbrand.com/best-global-brands/) |
+| KPMG · Customer Experience Excellence 2025–2026 | Enlace roto (404) | [Web](https://kpmg.com/uk/en/services/consulting/customer/customer-experience-excellence.html) |
+| Interbrand · Best Global Brands 2025 | Solo copia bloqueada | [Web](https://tools.prnewswire.com/en-us/live/20813/release/20251015EN97278) |
 | FutureBrand · Index 2022 | El PDF ya no está publicado | [Web](https://futurebrand.com/futurebrand-index) |
 | Getty Images · Creative Trends 2026 | El sitio bloquea la descarga | [Web](https://www.gettyimages.com/visualgps/creative-trends/technology/2026-creative-trends-mid-year-check-in) |
