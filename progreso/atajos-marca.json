@@ -45,7 +45,10 @@
   }
  },
  "star": {
-  "mkg-0-1": true
+  "mkg-0-1": true,
+  "mkg-2-1": true,
+  "mkg-2-0": true,
+  "mkg-2-2": true
  },
  "days": [
   "2026-12-08"
